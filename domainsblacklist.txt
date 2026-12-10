@@ -232,3 +232,6 @@ webzcraft.org
 wtechnote.org
 zartmedia.org
 zonawood.org
+correos.cl-app.beer
+cl-app.beer
+proxy.proxiware.com
