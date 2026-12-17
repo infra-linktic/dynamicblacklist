@@ -62,3 +62,4 @@ https://simpol.info/api/v2/init/peroxide-script-gui
 https://simpol.info/dl/peroxide-script-gui-v1.0.7-x64.zip
 https://simpol.info/get/peroxide-script-gui
 http://ai104xrppc.smartrelease.jp/wcnnp/wp-content/plugins/advanced-custom-fields-pro/acd.php
+https://grupocapp.com/sharedDir
