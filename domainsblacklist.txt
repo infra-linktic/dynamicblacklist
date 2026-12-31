@@ -299,3 +299,5 @@ bitfit.io
 oddium.io
 www.leadgg.com
 licensecheckmax.com
+api.abra-cadabra.cfd
+abra-cadabra.sbs
